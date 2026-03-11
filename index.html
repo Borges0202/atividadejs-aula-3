@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script src="script.js"></script>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Lista data</legend>
+
+            <input type="button" onclick="teste()" value="Mostrar data">
+
+            <ul>
+                <li id="dia"></li>
+                <li id="mes"></li>
+                <li id="ano"></li>
+            </ul>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Dominio do E-mail</legend>
+
+            <label for="email"></label>
+            <input type="email" id="email">
+
+            <br>
+
+            <input type="button" onclick="dominioEmail()" value="enviar">
+
+            <p id="dominio"></p>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Placa de carro</legend>
+
+            <label for="placa"></label>
+            <input type="text" id="placa">
+
+            <br>
+
+            <input type="button" onclick="plcaCarro()" value="enviar">
+
+            <p id="placa"></p>
+
+        </fieldset>
+
+
+    </form>
+
+</body>
+
+</html>
